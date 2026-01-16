@@ -1,0 +1,397 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Navigation Styles */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  z-index: 999;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav li {
+  margin: 0 15px;
+}
+nav a {
+  color: #0ff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #f0f;
+}
+
+/* Sections */
+.section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Neon Gradient */
+.neon-gradient {
+  background: linear-gradient(45deg, #0ff, #f0f, #ff0);
+  background-size: 600% 600%;
+  animation: gradientShift 15s ease infinite;
+  color: #fff;
+}
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Neon Glow */
+.neon-glow {
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff;
+  color: #0ff;
+}
+
+/* Neon Light & Border Styles */
+.neon-light {
+  box-shadow: 0 0 20px #0ff, inset 0 0 20px #0ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+.neon-border {
+  border: 2px solid #0ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+.neon-text {
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  font-size: 2em;
+}
+
+/* 3D Sphere Styles */
+.sphere {
+  width: 200px;
+  height: 200px;
+  margin-top: 30px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #0ff, inset 0 0 20px #0ff;
+  background: transparent;
+}
+
+/* Form Styles */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin-top: 20px;
+}
+input, textarea {
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: #0ff;
+  font-family: 'Orbitron', sans-serif;
+}
+button {
+  padding: 15px;
+  margin-top: 10px;
+  background: linear-gradient(45deg, #0ff, #f0f);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #0ff, inset 0 0 10px #0ff;
+  transition: 0.3s;
+}
+button:hover {
+  box-shadow: 0 0 30px #0ff, inset 0 0 20px #0ff;
+  transform: scale(1.05);
+}/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Navigation Styles */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  z-index: 999;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav li {
+  margin: 0 15px;
+}
+nav a {
+  color: #0ff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #f0f;
+}
+
+/* Sections */
+.section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Neon Gradient */
+.neon-gradient {
+  background: linear-gradient(45deg, #0ff, #f0f, #ff0);
+  background-size: 600% 600%;
+  animation: gradientShift 15s ease infinite;
+  color: #fff;
+}
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Neon Glow */
+.neon-glow {
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff;
+  color: #0ff;
+}
+
+/* Neon Light & Border Styles */
+.neon-light {
+  box-shadow: 0 0 20px #0ff, inset 0 0 20px #0ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+.neon-border {
+  border: 2px solid #0ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+.neon-text {
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  font-size: 2em;
+}
+
+/* 3D Sphere Styles */
+.sphere {
+  width: 200px;
+  height: 200px;
+  margin-top: 30px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #0ff, inset 0 0 20px #0ff;
+  background: transparent;
+}
+
+/* Form Styles */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin-top: 20px;
+}
+input, textarea {
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: #0ff;
+  font-family: 'Orbitron', sans-serif;
+}
+button {
+  padding: 15px;
+  margin-top: 10px;
+  background: linear-gradient(45deg, #0ff, #f0f);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #0ff, inset 0 0 10px #0ff;
+  transition: 0.3s;
+}
+button:hover {
+  box-shadow: 0 0 30px #0ff, inset 0 0 20px #0ff;
+  transform: scale(1.05);
+}/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Navigation Styles */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  z-index: 999;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav li {
+  margin: 0 15px;
+}
+nav a {
+  color: #0ff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #f0f;
+}
+
+/* Sections */
+.section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Neon Gradient */
+.neon-gradient {
+  background: linear-gradient(45deg, #0ff, #f0f, #ff0);
+  background-size: 600% 600%;
+  animation: gradientShift 15s ease infinite;
+  color: #fff;
+}
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Neon Glow */
+.neon-glow {
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff;
+  color: #0ff;
+}
+
+/* Neon Light & Border Styles */
+.neon-light {
+  box-shadow: 0 0 20px #0ff, inset 0 0 20px #0ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+.neon-border {
+  border: 2px solid #0ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+.neon-text {
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  font-size: 2em;
+}
+
+/* 3D Sphere Styles */
+.sphere {
+  width: 200px;
+  height: 200px;
+  margin-top: 30px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #0ff, inset 0 0 20px #0ff;
+  background: transparent;
+}
+
+/* Form Styles */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin-top: 20px;
+}
+input, textarea {
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: #0ff;
+  font-family: 'Orbitron', sans-serif;
+}
+button {
+  padding: 15px;
+  margin-top: 10px;
+  background: linear-gradient(45deg, #0ff, #f0f);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #0ff, inset 0 0 10px #0ff;
+  transition: 0.3s;
+}
+button:hover {
+  box-shadow: 0 0 30px #0ff, inset 0 0 20px #0ff;
+  transform: scale(1.05);
+}

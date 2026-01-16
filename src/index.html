@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fusion Sphere - The Ultimate AI & 3D Experience</title>
+<!-- Google Fonts for Neon & Tech Style -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+<!-- Stylesheet -->
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#login">Login</a></li>
+  </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="section neon-gradient">
+  <h1>Fusion Sphere AI</h1>
+  <p>Unlock the future with AI, 3D designs, and neon lights</p>
+  <button onclick="scrollToSection('about')">Explore More</button>
+  <!-- 3D Sphere -->
+  <div class="sphere"></div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section neon-glow">
+  <h2>About Us</h2>
+  <p>We are pushing the boundaries of AI, design, and immersive experiences.</p>
+</section>
+
+<!-- Features -->
+<section id="features" class="section neon-light">
+  <h2>Features</h2>
+  <ul>
+    <li>AI-powered chat and assistance</li>
+    <li>3D Neon Designs</li>
+    <li>Secure Login & Registration</li>
+    <li>Contact & Support</li>
+  </ul>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section neon-border">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Name" required />
+    <input type="email" placeholder="Email" required />
+    <textarea placeholder="Your message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<!-- Login/Register -->
+<section id="login" class="section neon-text">
+  <h2>Login / Register</h2>
+  <form id="loginForm">
+    <input type="text" placeholder="Username" required />
+    <input type="password" placeholder="Password" required />
+    <button type="submit">Login</button>
+  </form>
+</section>
+
+<!-- Scripts -->
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Handle contact form submit
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you for reaching out! (Form submission simulated)');
+    this.reset();
+  });
+
+  // Handle login form submit
+  document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Login simulated! (No backend connected)');
+    this.reset();
+  });
+</script>
+
+<!-- Include Three.js for 3D Sphere -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+<script>
+  // Initialize 3D Sphere
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(75, window.innerWidth/ window.innerHeight, 0.1, 1000);
+  const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+  renderer.setSize(200, 200);
+  document.querySelector('.sphere').appendChild(renderer.domElement);
+
+  // Geometry and Material
+  const geometry = new THREE.SphereGeometry(1, 64, 64);
+  const material = new THREE.MeshStandardMaterial({ color: 0x0fffff, metalness: 0.5, roughness: 0.2 });
+  const sphere = new THREE.Mesh(geometry, material);
+  scene.add(sphere);
+
+  // Lights
+  const ambientLight = new THREE.AmbientLight(0xffffff, 1);
+  scene.add(ambientLight);
+  const pointLight = new THREE.PointLight(0xffffff, 1);
+  pointLight.position.set(5,5,5);
+  scene.add(pointLight);
+
+  camera.position.z = 3;
+
+  function animate() {
+    requestAnimationFrame(animate);
+    sphere.rotation.y += 0.005;
+    renderer.render(scene, camera);
+  }
+  animate();
+
+  // Responsive resize
+  window.addEventListener('resize', () => {
+    renderer.setSize(200, 200);
+    camera.aspect = 1;
+    camera.updateProjectionMatrix();
+  });
+</script>
+</body>
+</html>
